@@ -9,7 +9,7 @@ etudiants=list()
 def demander_nom():
 
     while 1:
-        nom=input("Entrer votre nom: ").strip()
+        nom=input("Entrer votre nom et prenom: ").strip()
         if nom!="":
             return nom
         else:
