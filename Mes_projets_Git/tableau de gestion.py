@@ -96,8 +96,9 @@ def menu():
             print("Programme terminer.")
             break
         else:
-            print("Choix invalide.")
+            print("Choix invalide,veuiller taper en suivant les numero du menu.")
             input("apuie sur ENTREE: ")
             
 menu()
 
+sad
